@@ -1,0 +1,6 @@
+assignment,duedate,timestamp,student_id,last_name,first_name,email,raw_score,late_submission_penalty,score,max_score
+python_basics,,,edge_cases,Cases,Edge,,18.0,0.0,18.0,36.0
+python_basics,,,runtime_error,Error,Runtime,,4.0,0.0,4.0,36.0
+python_basics,,,correct_impl,Implementation,Correct,,36.0,0.0,36.0,36.0
+python_basics,,,incorrect_impl,Implementation,Incorrect,,1.0,0.0,1.0,36.0
+python_basics,,,missing_impl,Implementation,Missing,,0.0,0.0,0.0,36.0
